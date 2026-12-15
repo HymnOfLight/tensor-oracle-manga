@@ -730,6 +730,19 @@
       .card-surface { padding: 1.75rem 1.95rem; }
     }
 
+    .atg-guide {
+      display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between;
+      gap:0.7rem 1rem; padding:0.8rem 1rem; border:1.5px solid var(--indigo-border);
+      background:var(--indigo-soft); border-radius:var(--radius-md); color:var(--comic-ink);
+    }
+    .atg-guide small { display:block; color:var(--ink-600); font-size:0.86rem; margin-top:0.15rem; }
+    .atg-guide a { display:inline-flex; align-items:center; min-height:44px; padding:0.45rem 0.9rem;
+      border:1.5px solid var(--indigo); border-radius:0.7rem; text-decoration:none;
+      color:white; background:var(--indigo); font-size:0.92rem; font-weight:700; }
+    .atg-guide a[download] { color:var(--indigo); background:white; }
+    .atg-guide a:hover { text-decoration:underline; }
+    .atg-guide a:focus-visible { outline:3px solid var(--amber); outline-offset:3px; }
+
     .hero-surface {
       background: linear-gradient(160deg, #FFFFFF 0%, #F7F6FF 55%, #FDF8ED 100%);
     }
@@ -1472,6 +1485,17 @@
             <span class="lang-en">How a 7-Person Clock Secret Collided with a Disclaimer-Stacking Dragon Girl's 104-Page Scroll!</span>
           </h1>
         </div>
+
+        <aside class="atg-guide">
+          <div>
+            <strong><span class="lang-zh">《算术张量几何正本清源》</span><span class="lang-en">Arithmetic Tensor Geometry Done Right</span></strong>
+            <small><span class="lang-zh">本科生导读与漫话插图版 · 158 页</span><span class="lang-en">Illustrated undergraduate guide in Chinese · 158 pages</span> · PDF · 12.1 MB</small>
+          </div>
+          <div class="btn-row">
+            <a href="./atg-done-right.pdf" target="_blank" rel="noopener"><span class="lang-zh">在线阅读 ↗</span><span class="lang-en">Read PDF ↗</span></a>
+            <a href="./atg-done-right.pdf" download="算术张量几何正本清源.pdf"><span class="lang-zh">下载 PDF</span><span class="lang-en">Download PDF</span></a>
+          </div>
+        </aside>
 
         <!-- MANGA PANEL 1: HERO COVER -->
         <figure class="manga-panel">
